@@ -1,0 +1,4 @@
+count = 6
+while count <= 12:
+    print(count)
+    count = count + 1
