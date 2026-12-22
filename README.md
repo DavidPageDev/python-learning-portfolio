@@ -10,6 +10,7 @@ I am David Page, a Computer Science student at Southern New Hampshire University
 | [Discount calculator](discount_calculator.py) | Conditional logic with `if`, `elif` and `else` |
 | [Counting loop](while_loop.py) | `while` loops, comparisons and counters |
 | [Inventory Management System V2](inventory_management_v2.py) | Dictionaries, adding/updating/deleting keys, `.items()`, `.values()` and `sum()` |
+| [Business Calculator V2](business_calculator_v2.py) | Reusable functions, parameters, arguments, return values and function composition |
 
 ## How to run
 
@@ -37,6 +38,21 @@ Beard Balm 30
 Beard Brush 25
 Conditioner 15
 Total Inventory: 145
+```
+
+### Business Calculator V2 (Day 7)
+
+A guided learning project that calculates revenue and profit using two reusable Python functions. It passes arguments to functions, stores returned results, and uses the revenue result as an input to the profit calculation. This version uses fixed sample values for demonstration rather than interactive input.
+
+```sh
+python business_calculator_v2.py
+```
+
+Expected output:
+
+```text
+Revenue: 2000
+Profit: 1350
 ```
 
 ## Learning goals
