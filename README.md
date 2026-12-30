@@ -11,6 +11,7 @@ I am David Page, a Computer Science student at Southern New Hampshire University
 | [Counting loop](while_loop.py) | `while` loops, comparisons and counters |
 | [Inventory Management System V2](inventory_management_v2.py) | Dictionaries, adding/updating/deleting keys, `.items()`, `.values()` and `sum()` |
 | [Business Calculator V2](business_calculator_v2.py) | Reusable functions, parameters, arguments, return values and function composition |
+| [Crown & Roots Sales Calculator](sales_calculator.py) | Numeric input, revenue calculations, and exception handling with `try` and `except ValueError` |
 
 ## How to run
 
@@ -20,7 +21,7 @@ Use Python 3. Download or clone the repository, open a terminal in its folder, a
 python profit_calculator.py
 ```
 
-These are beginner exercises developed during guided Python practice. The calculators currently assume valid numeric input.
+These are beginner exercises developed during guided Python practice. The earlier calculators assume valid numeric input; the Day 9 sales calculator handles invalid numeric input.
 
 ### Inventory Management System V2 (Day 6)
 
@@ -54,6 +55,22 @@ Expected output:
 Revenue: 2000
 Profit: 1350
 ```
+
+### Crown & Roots Sales Calculator (Day 9)
+
+An independently completed beginner project that asks for a quantity and unit price, calculates revenue, and catches invalid numeric input with `try` and `except ValueError` instead of crashing.
+
+```sh
+python sales_calculator.py
+```
+
+For a quantity of `50` and a price of `20`, the program displays:
+
+```text
+Revenue: 1000.0
+```
+
+If either input cannot be converted to the required number type, the program displays `Invalid input`. This learning version does not retry input or check for negative values.
 
 ## Learning goals
 
